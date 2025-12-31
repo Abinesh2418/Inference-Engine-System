@@ -1,0 +1,17 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+httpx==0.25.1
+redis==5.0.1
+python-dotenv==1.2.1
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# LLM API Client - Groq Only
+groq>=0.4.0
+
+# PostgreSQL Integration
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
